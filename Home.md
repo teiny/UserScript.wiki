@@ -4,7 +4,7 @@
 
 | 脚本 | 文件 | 功能 | 说明书 |
 | --- | --- | --- | --- |
-| 搜索栏增强 | [SearchTab.js](./SearchTab.js) | 在搜索页面顶部切换搜索引擎，沿用当前搜索词 | [搜索栏增强 wiki](https://github.com/teiny/UserScript/wiki/搜索栏增强/) |
+| 搜索栏增强 | [SearchTab.js](./SearchTab.js) | 在搜索页面顶部切换搜索引擎，沿用当前搜索词 | [搜索栏增强 wiki](./搜索栏增强/) |
 
 ## 安装
 
